@@ -1,6 +1,5 @@
-// App.jsx
 import { useEffect, useState } from "react";
-import SurahCard from "./components/SurahCard";
+import SurahCard from "./components/SurahCard";     // ← huruf S dan C besar
 import { CarouselComp } from "./components/CarouselComp";
 import { Spinner, TextInput, Badge } from "flowbite-react";
 import { Link } from "react-router-dom";
@@ -71,13 +70,10 @@ export default function App() {
   return (
     <div className="bg-gradient-to-br from-slate-50 via-white to-teal-50/30 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-10">
-        
-        {/* Carousel */}
         <div className="mb-10 sm:mb-14 lg:mb-16" data-aos="fade-down">
           <CarouselComp />
         </div>
 
-        {/* Header Section */}
         <div className="text-center mb-12 sm:mb-16" data-aos="fade-up">
           <div className="inline-flex items-center gap-2 bg-teal-100/80 backdrop-blur-sm px-4 py-1.5 rounded-full mb-4 shadow-sm">
             <HiBookOpen className="w-4 h-4 text-teal-700" />
@@ -99,7 +95,6 @@ export default function App() {
           </div>
         </div>
 
-        {/* Feature Cards - lebih rapi dengan efek glass */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 md:gap-7 mb-16" data-aos="zoom-in-up">
           <div className="bg-white/70 backdrop-blur-sm rounded-2xl shadow-md p-5 text-center hover:shadow-lg transition-all hover:-translate-y-1 border border-teal-100">
             <div className="bg-teal-100 w-14 h-14 rounded-2xl flex items-center justify-center mx-auto mb-3">
@@ -124,7 +119,6 @@ export default function App() {
           </div>
         </div>
 
-        {/* Search Bar */}
         <div className="mb-10" data-aos="fade-right">
           <div className="relative max-w-xl mx-auto lg:mx-0">
             <TextInput
@@ -145,7 +139,6 @@ export default function App() {
           </div>
         </div>
 
-        {/* Grid Surah */}
         <div data-aos="fade-up">
           {filteredSurah.length === 0 ? (
             <div className="text-center py-20 bg-white/50 rounded-2xl">
@@ -179,7 +172,6 @@ export default function App() {
           )}
         </div>
 
-        {/* Footer Note */}
         <div className="mt-16 pt-8 border-t border-teal-200 text-center">
           <p className="text-gray-500 text-xs sm:text-sm">
             © {new Date().getFullYear()} Al-Qur'an Digital | Sumber: equran.id

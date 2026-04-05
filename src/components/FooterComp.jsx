@@ -1,4 +1,3 @@
-// components/FooterComp.jsx
 import { Footer } from "flowbite-react";
 import imageLogo from "../assets/alQuran.jpg";
 
@@ -12,9 +11,7 @@ export default function FooterComp() {
               <img src={imageLogo} alt="logo" className="w-8 h-8 sm:w-10 sm:h-10 rounded-full" />
               <span className="text-lg sm:text-xl font-semibold">AlQuran Digital</span>
             </div>
-            <p className="mt-3 text-sm text-teal-100">
-              Baca Al-Qur'an online dengan terjemahan dan audio.
-            </p>
+            <p className="mt-3 text-sm text-teal-100">Baca Al-Qur'an online dengan terjemahan dan audio.</p>
           </div>
           <div>
             <h2 className="font-semibold mb-3">Navigasi</h2>
@@ -29,9 +26,7 @@ export default function FooterComp() {
           </div>
           <div>
             <h2 className="font-semibold mb-3">Tentang</h2>
-            <p className="text-sm text-teal-100">
-              Aplikasi digital untuk memudahkan membaca dan memahami Al-Qur'an.
-            </p>
+            <p className="text-sm text-teal-100">Aplikasi digital untuk memudahkan membaca dan memahami Al-Qur'an.</p>
           </div>
         </div>
         <div className="border-t border-teal-800 mt-8 pt-4 text-center text-sm text-teal-200">

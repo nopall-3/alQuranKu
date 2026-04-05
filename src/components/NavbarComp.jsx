@@ -1,4 +1,3 @@
-// components/NavbarComp.jsx
 import { Navbar, NavbarBrand } from "flowbite-react";
 import imageLogo from "../assets/alQuran.jpg";
 

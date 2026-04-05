@@ -1,4 +1,3 @@
-// components/SurahCard.jsx
 import { Card } from "flowbite-react";
 
 export default function SurahCard({ number, name, translation, ayahCount, arabic }) {
